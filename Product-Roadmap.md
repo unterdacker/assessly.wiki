@@ -21,7 +21,7 @@
 
 ### Near-term
 
-- CI/CD pipeline (GitHub Actions: lint, tests, Docker build on every PR)
+✅ CI/CD pipeline (GitHub Actions: lint, tests, Docker build on every PR)
 - Expand test coverage to > 80% (auth, audit trail, GDPR flows)
 - OpenAPI spec for all API routes
 - Wire rate limiting to all public routes
